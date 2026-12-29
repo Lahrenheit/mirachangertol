@@ -3,7 +3,7 @@
 ![Stars](https://img.shields.io/github/stars/Lahrenheit/mirachangertol?style=flat&label=Stars&color=ff69b4) ![Forks](https://img.shields.io/github/forks/Lahrenheit/mirachangertol?style=flat&label=Forks&color=orange) ![Watchers](https://img.shields.io/github/watchers/Lahrenheit/mirachangertol?style=flat&label=Watchers&color=blue)
 ![Tamaño del repo](https://img.shields.io/github/repo-size/Lahrenheit/mirachangertol?style=flat) ![Última versión](https://img.shields.io/github/v/release/Lahrenheit/mirachangertol?style=flat&color=success)
 ![Descargas totales](https://img.shields.io/github/downloads/Lahrenheit/mirachangertol/total?style=flat&color=blue)
-[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License](https://img.shields.io/github/license/Lahrenheit/mirachangertol?color=6b34db)](LICENSE)
 [![Donate](https://tinyurl.com/2fjj49ru)](http://tinyurl.com/lahrenheit)
 
 
